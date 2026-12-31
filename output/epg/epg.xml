@@ -1,5 +1,5 @@
 <?xml version="1.0" ?>
-<tv date="20261231020323 +0800">
+<tv date="20261231173858 +0800">
 	<channel id="CCTV-1">
 		<display-name lang="zh">CCTV-1</display-name>
 	</channel>
@@ -819,6 +819,60 @@
 	<programme channel="CCTV-1" start="20270102012100 +0800" stop="20270102020500 +0800">
 		<title lang="zh">生活圈精编</title>
 	</programme>
+	<programme channel="CCTV-1" start="20270102020500 +0800" stop="20270102023700 +0800">
+		<title lang="zh">晚间新闻</title>
+	</programme>
+	<programme channel="CCTV-1" start="20270102023700 +0800" stop="20270102024500 +0800">
+		<title lang="zh">舆图记：鱼鳞图册-塘</title>
+	</programme>
+	<programme channel="CCTV-1" start="20270102024500 +0800" stop="20270102042000 +0800">
+		<title lang="zh">山水间的家Ⅴ(6)</title>
+	</programme>
+	<programme channel="CCTV-1" start="20270102042000 +0800" stop="20270102045200 +0800">
+		<title lang="zh">本草流芳：黄连</title>
+	</programme>
+	<programme channel="CCTV-1" start="20270102045200 +0800" stop="20270102052700 +0800">
+		<title lang="zh">新闻联播</title>
+	</programme>
+	<programme channel="CCTV-1" start="20270102052700 +0800" stop="20270102055900 +0800">
+		<title lang="zh">农耕探文明(8)</title>
+	</programme>
+	<programme channel="CCTV-1" start="20270102055900 +0800" stop="20270102060000 +0800">
+		<title lang="zh">中华人民共和国国歌</title>
+	</programme>
+	<programme channel="CCTV-1" start="20270102060000 +0800" stop="20270102070000 +0800">
+		<title lang="zh">朝闻天下</title>
+	</programme>
+	<programme channel="CCTV-1" start="20270102070000 +0800" stop="20270102070100 +0800">
+		<title lang="zh">中华人民共和国国歌</title>
+	</programme>
+	<programme channel="CCTV-1" start="20270102070100 +0800" stop="20270102083600 +0800">
+		<title lang="zh">朝闻天下</title>
+	</programme>
+	<programme channel="CCTV-1" start="20270102083600 +0800" stop="20270102090900 +0800">
+		<title lang="zh">生活圈</title>
+	</programme>
+	<programme channel="CCTV-1" start="20270102090900 +0800" stop="20270102100000 +0800">
+		<title lang="zh">家业(16)</title>
+	</programme>
+	<programme channel="CCTV-1" start="20270102100000 +0800" stop="20270102110200 +0800">
+		<title lang="zh">新闻直播间</title>
+	</programme>
+	<programme channel="CCTV-1" start="20270102110200 +0800" stop="20270102114800 +0800">
+		<title lang="zh">家业(17)</title>
+	</programme>
+	<programme channel="CCTV-1" start="20270102114800 +0800" stop="20270102115400 +0800">
+		<title lang="zh">《三餐四季》宣传片</title>
+	</programme>
+	<programme channel="CCTV-1" start="20270102115400 +0800" stop="20270102120000 +0800">
+		<title lang="zh">秘境之眼</title>
+	</programme>
+	<programme channel="CCTV-1" start="20270102120000 +0800" stop="20270102123300 +0800">
+		<title lang="zh">新闻30分</title>
+	</programme>
+	<programme channel="CCTV-1" start="20270102123300 +0800" stop="20270102141500 +0800">
+		<title lang="zh">山水间的家Ⅴ(5)</title>
+	</programme>
 	<channel id="CCTV-5">
 		<display-name lang="zh">CCTV-5</display-name>
 	</channel>
@@ -1428,14 +1482,62 @@
 	<programme channel="CCTV-5" start="20270101230500 +0800" stop="20270101235900 +0800">
 		<title lang="zh">实况录像-华彩2026—CMG体育记忆 12</title>
 	</programme>
-	<programme channel="CCTV-5" start="20270102000000 +0800" stop="20270102000500 +0800">
+	<programme channel="CCTV-5" start="20270102000000 +0800" stop="20270102000400 +0800">
 		<title lang="zh">华彩2026:CMG体育记忆(12)</title>
 	</programme>
-	<programme channel="CCTV-5" start="20270102000500 +0800" stop="20270102010600 +0800">
+	<programme channel="CCTV-5" start="20270102000400 +0800" stop="20270102010400 +0800">
 		<title lang="zh">2026年世界举重锦标赛</title>
 	</programme>
-	<programme channel="CCTV-5" start="20270102010600 +0800" stop="20270102023600 +0800">
+	<programme channel="CCTV-5" start="20270102010400 +0800" stop="20270102023000 +0800">
 		<title lang="zh">英超联赛第15轮:阿森纳-伯恩茅斯</title>
+	</programme>
+	<programme channel="CCTV-5" start="20270102023000 +0800" stop="20270102035000 +0800">
+		<title lang="zh">CBA:上海久事-新疆广汇能源</title>
+	</programme>
+	<programme channel="CCTV-5" start="20270102035000 +0800" stop="20270102040000 +0800">
+		<title lang="zh">荣耀十分:2026年短池游泳锦标赛</title>
+	</programme>
+	<programme channel="CCTV-5" start="20270102040000 +0800" stop="20270102052000 +0800">
+		<title lang="zh">2026年世界田联钻石联赛奥斯陆站</title>
+	</programme>
+	<programme channel="CCTV-5" start="20270102052000 +0800" stop="20270102055500 +0800">
+		<title lang="zh">荣耀十分:世界皮划艇静水锦标赛</title>
+	</programme>
+	<programme channel="CCTV-5" start="20270102055500 +0800" stop="20270102060000 +0800">
+		<title lang="zh">中华人民共和国国歌</title>
+	</programme>
+	<programme channel="CCTV-5" start="20270102060000 +0800" stop="20270102063000 +0800">
+		<title lang="zh">2026/2027英超联赛第12轮集锦</title>
+	</programme>
+	<programme channel="CCTV-5" start="20270102063000 +0800" stop="20270102070000 +0800">
+		<title lang="zh">健身动起来</title>
+	</programme>
+	<programme channel="CCTV-5" start="20270102070000 +0800" stop="20270102080500 +0800">
+		<title lang="zh">体坛晨报</title>
+	</programme>
+	<programme channel="CCTV-5" start="20270102080500 +0800" stop="20270102090500 +0800">
+		<title lang="zh">国际马联场地障碍世界杯米赫伦站</title>
+	</programme>
+	<programme channel="CCTV-5" start="20270102090500 +0800" stop="20270102092000 +0800">
+		<title lang="zh">荣耀十分:2026年短池游泳锦标赛</title>
+	</programme>
+	<programme channel="CCTV-5" start="20270102092000 +0800" stop="20270102102000 +0800">
+		<title lang="zh">2026/2027NBA常规赛:独行侠-火箭</title>
+	</programme>
+	<programme channel="CCTV-5" start="20270102102000 +0800" stop="20270102112000 +0800">
+		<title lang="zh">2026/2027NBA常规赛:独行侠-火箭</title>
+	</programme>
+	<programme channel="CCTV-5" start="20270102112000 +0800" stop="20270102120000 +0800">
+		<title lang="zh">2026/2027NBA常规赛:独行侠-火箭</title>
+	</programme>
+	<programme channel="CCTV-5" start="20270102120000 +0800" stop="20270102123500 +0800">
+		<title lang="zh">体坛快讯</title>
+	</programme>
+	<programme channel="CCTV-5" start="20270102123500 +0800" stop="20270102125800 +0800">
+		<title lang="zh">艺术里的奥林匹克</title>
+	</programme>
+	<programme channel="CCTV-5" start="20270102125800 +0800" stop="20270102143000 +0800">
+		<title lang="zh">国际乒联混合团体世界杯半决赛</title>
 	</programme>
 	<channel id="CCTV-5+">
 		<display-name lang="zh">CCTV-5+</display-name>
@@ -1928,5 +2030,32 @@
 	</programme>
 	<programme channel="CCTV-5+" start="20270102010600 +0800" stop="20270102023600 +0800">
 		<title lang="zh">CBA第16轮:北京首钢-辽宁本钢</title>
+	</programme>
+	<programme channel="CCTV-5+" start="20270102023600 +0800" stop="20270102040000 +0800">
+		<title lang="zh">英超联赛第15轮:利物浦-利兹联</title>
+	</programme>
+	<programme channel="CCTV-5+" start="20270102040000 +0800" stop="20270102053000 +0800">
+		<title lang="zh">2026年中国网球公开赛女单半决赛</title>
+	</programme>
+	<programme channel="CCTV-5+" start="20270102053000 +0800" stop="20270102060000 +0800">
+		<title lang="zh">2026国际篮联三人篮球世界巡回赛</title>
+	</programme>
+	<programme channel="CCTV-5+" start="20270102060000 +0800" stop="20270102073000 +0800">
+		<title lang="zh">2026年世界田联钻石联赛罗马站</title>
+	</programme>
+	<programme channel="CCTV-5+" start="20270102073000 +0800" stop="20270102090000 +0800">
+		<title lang="zh">2026/2027赛季斯诺克国际锦标赛</title>
+	</programme>
+	<programme channel="CCTV-5+" start="20270102090000 +0800" stop="20270102103000 +0800">
+		<title lang="zh">CBA:浙江稠州金租-福建晋江文旅</title>
+	</programme>
+	<programme channel="CCTV-5+" start="20270102103000 +0800" stop="20270102113100 +0800">
+		<title lang="zh">速度滑冰世界杯挪威斯塔万格站</title>
+	</programme>
+	<programme channel="CCTV-5+" start="20270102113100 +0800" stop="20270102123200 +0800">
+		<title lang="zh">国际马联场地障碍世界杯里昂站</title>
+	</programme>
+	<programme channel="CCTV-5+" start="20270102123200 +0800" stop="20270102140200 +0800">
+		<title lang="zh">英超联赛第18轮:富勒姆-阿森纳</title>
 	</programme>
 </tv>
